@@ -12,7 +12,12 @@ Met het schematische structuur ben ik vervolgens aan de slag gegaan met 3 versch
 
 ![To the moon.pdf](https://github.com/latoyaln/schets-je-ontwikkeling/files/13224592/To.the.moon.pdf)
 
+Bij dit idee ben ik onderweg naar de maan. Tussendoor kom ik dingen tegen die goed gingen en de planeten zijn obstakels waar ik tegen aan liep.
+
 ![Mountain.pdf](https://github.com/latoyaln/schets-je-ontwikkeling/files/13224596/Mountain.pdf)
+Hier ben ik op weg naar het einde. De vlaggen zijn punten waarop het goed ging en de klimpunten zijn de valkuilen omdat dit wat moeilijker ging.
 
 ![Data Meta.pdf](https://github.com/latoyaln/schets-je-ontwikkeling/files/13224598/Data.Meta.pdf)
+
+Dit is een soort data structuur waarbij er verschillende uitgaans punten zijn waar dingen goed of fout gingen.
 
