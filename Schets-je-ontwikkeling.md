@@ -21,3 +21,11 @@ Hier ben ik op weg naar het einde. De vlaggen zijn punten waarop het goed ging e
 
 Dit is een soort data structuur waarbij er verschillende uitgaans punten zijn waar dingen goed of fout gingen.
 
+## Convergeren
+
+Met deze verschillende ideeën heb ik er uiteindelijk 1 uitgewerkt. Hier is goed te zien dat de sterren hoogte punten waren en de planeten een paar obstakels. 
+
+Ik heb dit uiteindelijk uitgewerkt naar ‘Latoya’s moon trip’
+
+![LATOYAS moontrip.pdf](https://github.com/latoyaln/schets-je-ontwikkeling/files/13224640/LATOYAS.moontrip.pdf)
+
